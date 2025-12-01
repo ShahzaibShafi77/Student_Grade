@@ -1,0 +1,55 @@
+body{
+  background-color: black;
+}
+h1 {
+  text-align: center;
+  margin: 20vh auto 0 auto;
+  color: white;
+  box-shadow: 1px 2px 2px 3px silver;
+  width: 40vw;
+  padding: 4px;
+}
+.sec1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+  gap: 30px;
+}
+.sec1 input{
+ height: 5vh;
+ width: 17vw;
+}
+.sec1 button{
+height: 6vh;
+  width: 10vw;
+  font-weight: bold;
+  border-radius: 2px;
+  border: none;
+}
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+th,td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+th {
+  background-color: #dddddd;
+}
+button:hover{
+  cursor: pointer;
+  background-color: aqua;
+  transition: background-color 0.5s ease;
+  color: rgb(0, 0, 0);
+}
+button{
+padding: 8px 15px;
+margin: 5px;
+cursor: pointer;
+}
